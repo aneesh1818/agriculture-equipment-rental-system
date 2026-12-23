@@ -2,11 +2,10 @@
 
 This project is a full-stack web application developed using the Flask micro-framework. It integrates a secure user authentication system with a machine learning model to provide real-time predictive analytics based on user input. The primary goal is to offer a secure, interactive, and scalable platform for deploying ML models.
 
-This project was submitted to Jawaharlal Nehru Technological University, Hyderabad, in partial fulfillment of the requirements for the award of a Bachelor of Technology in Computer Science and Engineering (Artificial Intelligence & Machine Learning).
+This project was in partial fulfillment of the requirements for the award of a Bachelor of Technology in Computer Science and Engineering 
+- **Author:** P.Aneesh Reddy (2303A51120)
+- **Institution:** SR University
 
-- **Author:** PALLA SRIJA (226Y1A66E3)
-- **Institution:** Sumathi Reddy Institute of Technology for Women
-- **Guide:** Ms. G. ARUNA, Asst. Professor
 
 ## 📋 Features
 
